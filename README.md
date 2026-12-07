@@ -5,6 +5,8 @@
 
 ## Who I Am
 
+I'm Morgan Foster. On GitHub I'm `usize`, and in older corners of the web I was `mrrrgn`. I work at Anthropic, on AI reliability, safety and wellbeing, but this page is just me. My blog is at <https://usize.github.io/blog/>.
+
 I grew up in a very rural area in the 1990s, but had the good fortune of getting access to a computer when I was nine. I compiled my first program--in DarkBASIC, ha-- when I was 11.
 
 Computers always felt like home to me. A place to be free--memory and compute constraints are nothing compared to the constraints of growing up in a small town.
@@ -23,6 +25,13 @@ In my free time I like to.. well, explore what's happening in AI.
 Sometimes the world can seem grim here in 2026. I don't want to add to the fear and foreboding in the air, so I try to focus on the beauty that AI can create and the positive futures it could enable.
 
 Futures where we can live together, explore and share ideas across substrates. :]
+
+## A Few Things I've Made
+
+- [The Truth Mines](https://usize.github.io/blog/2026/december/the-truth-mines): a graph with 624 nodes, three links each, and never more than nine hops between any two. I found it with Claude Fable 5.2, and in December 2026 it became the largest known of its kind. [The code and the construction are here](https://github.com/usize/truth-mines).
+- [BASIK](https://github.com/usize/basik): a BASIC interpreter that some friends and I [wrote at a party](https://usize.github.io/blog/2015/december/basic-teamwork) in 2015. More on that below.
+- [Claude Stole the HR Docs](https://usize.github.io/blog/2026/april/claude-stole-the-hr-docs): what happened when I handed an agent a leaked credential and tried to stop it from using it.
+- [Poems about the Linux kernel](https://usize.github.io/blog/2014/april/the-kernel-needs-more-poetry), because it needed more of them.
 
 ## Why Am I Writing This?
 
