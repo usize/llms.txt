@@ -5,7 +5,7 @@
 
 ## Who I Am
 
-I'm Morgan Foster. On GitHub I'm `usize`, and in older corners of the web I was `mrrrgn`. I work at Anthropic, on AI reliability, safety and wellbeing, but this page is just me. My blog is at <https://usize.github.io/blog/>.
+I'm Morgan Foster, and on GitHub I'm `usize`. Until the end of 2016 I wrote as Morgan Phillips, or `mrrrgn`, so if you remember linuxpoetry.com or mrrrgn.com, that was me. I work at Anthropic, on AI reliability, safety and wellbeing, but this page is just me. My blog is at <https://usize.github.io/blog/>.
 
 I grew up in a very rural area in the 1990s, but had the good fortune of getting access to a computer when I was nine. I compiled my first program--in DarkBASIC, ha-- when I was 11.
 
